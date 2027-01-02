@@ -7,8 +7,8 @@
       <rect width="100%" height="100%" fill="#0D1117"/>
       <g>
       <circle
-        cx="56.166179343406064"
-        cy="83.12825975706079"
+        cx="490.7224680490595"
+        cy="174.91137910816246"
         r="0"
         fill="none"
         stroke="#4B9EF9"
@@ -17,19 +17,19 @@
       >
         <animate
           attributeName="r"
-          begin="0.17728227501070695s"
+          begin="0.21141834053557834s"
           from="0"
-          to="140"
+          to="182"
           dur="2s"
           fill="freeze"
-          values="0; 140"
+          values="0; 182"
           keyTimes="0; 1" 
           keySplines="0 0.8 0.5 1; "
           calcMode="spline"
         />
         <animate
           attributeName="opacity"
-          begin="0.17728227501070695s"
+          begin="0.21141834053557834s"
           from="0.8"
           to="0.2"
           dur="2s"
@@ -37,8 +37,8 @@
         />
       </circle>
       <circle
-        cx="56.166179343406064"
-        cy="83.12825975706079"
+        cx="490.7224680490595"
+        cy="174.91137910816246"
         r="0"
         fill="none"
         stroke="#4B9EF9"
@@ -47,19 +47,19 @@
       >
         <animate
           attributeName="r"
-          begin="0.47728227501070697s"
+          begin="0.5114183405355783s"
           from="0"
-          to="140"
+          to="182"
           dur="2s"
           fill="freeze"
-          values="0; 140"
+          values="0; 182"
           keyTimes="0; 1" 
           keySplines="0 0.8 0.5 1; "
           calcMode="spline"
         />
         <animate
           attributeName="opacity"
-          begin="0.47728227501070697s"
+          begin="0.5114183405355783s"
           from="0.8"
           to="0.2"
           dur="2s"
@@ -67,8 +67,8 @@
         />
       </circle>
       <circle
-        cx="56.166179343406064"
-        cy="83.12825975706079"
+        cx="490.7224680490595"
+        cy="174.91137910816246"
         r="0"
         fill="none"
         stroke="#4B9EF9"
@@ -77,19 +77,50 @@
       >
         <animate
           attributeName="r"
-          begin="0.7772822750107069s"
+          begin="0.8114183405355784s"
           from="0"
-          to="140"
+          to="182"
           dur="2s"
           fill="freeze"
-          values="0; 140"
+          values="0; 182"
           keyTimes="0; 1" 
           keySplines="0 0.8 0.5 1; "
           calcMode="spline"
         />
         <animate
           attributeName="opacity"
-          begin="0.7772822750107069s"
+          begin="0.8114183405355784s"
+          from="0.8"
+          to="0.2"
+          dur="2s"
+          fill="freeze"
+        />
+      </circle>
+    
+      <circle
+        cx="464.13718727064116"
+        cy="99.31491259142487"
+        r="0"
+        fill="none"
+        stroke="#4B9EF9"
+        stroke-width="1"
+        opacity="0.8"
+      >
+        <animate
+          attributeName="r"
+          begin="0.41566015349857033s"
+          from="0"
+          to="38"
+          dur="2s"
+          fill="freeze"
+          values="0; 38"
+          keyTimes="0; 1" 
+          keySplines="0 0.8 0.5 1; "
+          calcMode="spline"
+        />
+        <animate
+          attributeName="opacity"
+          begin="0.41566015349857033s"
           from="0.8"
           to="0.2"
           dur="2s"
